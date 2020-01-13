@@ -1,0 +1,6 @@
+* þetta er verkefni 1 og er hulstur fyrir Arduino UNO
+* Að lokið festist og að gera Locking systemið á hulstrið
+* Ég notaði Box,Wedge og texta. erfitt að útskýra best að sýna
+* https://www.tinkercad.com/things/30jy72mmp1f-frantic-kup-migelo/edit?sharecode=RWGg-qkN56aGX4EJOW4owfpc5edimPSSxRtxAm7o0N4=
+*
+
