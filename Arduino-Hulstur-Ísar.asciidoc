@@ -3,5 +3,5 @@
 * Ég notaði Box,Wedge og texta. erfitt að útskýra best að sýna
 * https://www.tinkercad.com/things/30jy72mmp1f-frantic-kup-migelo/edit?sharecode=RWGg-qkN56aGX4EJOW4owfpc5edimPSSxRtxAm7o0N4=
 
-* image::https://raw.githubusercontent.com/Isar23/VESM1VS-IS/master/Arduino%20Case.PNG
+image::https://raw.githubusercontent.com/Isar23/VESM1VS-IS/master/Arduino%20Case.PNG[.]
 
